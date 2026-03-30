@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "RheumaGuide AR v2.0"
+abstract: "Comprehensive web-based clinical decision support tool for Rheumatoid Arthritis management. 14 integrated clinical modules based on PANLAR 2025 and EULAR 2025 guidelines."
+authors:
+  - family-names: "Therán-León"
+    given-names: "Juan Sebastián"
+    orcid: "https://orcid.org/0000-0002-4742-0403"
+    affiliation: "SERVIMED S.A.S. / Universidad de Santander (UDES), Colombia"
+  - family-names: "Otero-Rueda"
+    given-names: "Andrés Felipe"
+    orcid: "https://orcid.org/0000-0001-9366-580X"
+    affiliation: "SERVIMED S.A.S., Colombia"
+version: "2.0"
+date-released: "2026-03-30"
+url: "https://astounding-bubblegum-94d3ae.netlify.app/"
+repository-code: "https://github.com/jtheran/rheumaGuide-AR-v2"
+license: "CC-BY-4.0"
+keywords:
+  - rheumatoid arthritis
+  - clinical decision support
+  - PANLAR
+  - EULAR
+  - DAS28
+  - Latin America
+  - rheumatology
+  - DMARDs
